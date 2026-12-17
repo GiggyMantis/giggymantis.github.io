@@ -1944,7 +1944,7 @@ const east2276_firstpass = {
     "β" : "v", // β -> v
     "^[ɛeɪ]s\\.(ˈ?)" : "$1s", // reversal of proto-romance *įsC
     "(?<=nk\\.?ˈ?)t" : "k", // forward-assimilation in nct (as in *strinctum)
-    "(?<=k\\.)t(?=u#)" : "kʲ", // ctu -> cc(u)
+    "(?<=k\\.)t(?=u$)" : "kʲ", // ctu -> cc(u)
     "[ptkbdɡ](\\.?ˈ?)([ptk])" : "$2$1$2", // [C1 +stop][C2 +stop] -> C2C2
     "[bdɡ](\\.?ˈ?)([bdɡ])" : "$2$1$2",    
     "m(\\.?ˈ?)n" : "n$1n", // mn -> nn
