@@ -356,7 +356,7 @@ b {
 }
 
 cite {
-    display: block;
+    display: inline;
     text-align: right;
 }
 
