@@ -1962,7 +1962,7 @@ const east2276_firstpass = {
     "e(?!ː)" : "ɛ",
     "ː" : "",
     "(?<=a)l" : "w", // al -> aw 
-    "aw" : "o", // au -> o 
+    "aw" : "o", // au -> o // TODO: look into this more. specifically: malefactum?
     "(?<!ˈ[^\\.]*)([ieuoyøɔɛ])$" : "", // unstressed word-final vowels other than a are deleted
     "[rl]\\.$" : "\\.a$1",
     "(?<=[^aieuoyøɔɛ])w$" : "", // as in cinque
