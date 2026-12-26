@@ -577,6 +577,10 @@ a {
     transition: all .3s ease-in-out;
 }
 
+a.nutshell-expandable {
+    color: var(--baseLinkColor);
+}
+
 a:hover,
 a:focus {
     color: var(--baseLinkColorHover);
